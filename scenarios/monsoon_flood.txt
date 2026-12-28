@@ -1,0 +1,17 @@
+Timestamp: 2026-12-27 08:30 UTC+5:30
+Location: Low-lying river basin, Western Province (Sector South)
+
+Field Recon:
+- Continuous heavy rainfall (145 mm in 6 hours); river water level 1.2m above spill threshold.
+- Two primary access roads submerged under 0.6m water; landslide risk reported on eastern slope.
+- Approximately 180 households affected; 2 elderly care homes within 3 km of flooded embankment.
+
+Communications & Infrastructure:
+- 3 cellular towers running on backup battery (~4 hours remaining).
+- Intermittent 4G coverage causing delayed emergency SMS alerts.
+- Unverified social media rumor claiming dam failure causing panic near town center.
+
+Relief & Logistics:
+- 4 rescue boats and 6 ambulances currently staged at district depot.
+- 2 temporary school shelters opened (capacity 250 each); drinking water reserves for 24 hours.
+- Fuel supply normal, though southern depot access road is slowing refueling trucks.

@@ -1,0 +1,15 @@
+Timestamp: 2026-12-27 11:15 UTC+5:30
+Location: Coastal industrial & residential corridor
+
+Field Recon:
+- Transformer substation tripped following severe lightning squall; 42,000 customers without power.
+- Traffic signals offline across 9 major junctions causing gridlock near general hospital entrance.
+- No structural collapse reported, but heat/ventilation concerns emerging in ICU wing.
+
+Communications & Infrastructure:
+- Fiber backhaul degraded by 60%; emergency radio channel 4 experiencing heavy interference.
+- Suspected spoofed maintenance SMS circulating asking residents to shut off main breakers.
+
+Relief & Logistics:
+- Hospital diesel generator operating at 68% fuel (est. 10 hours autonomy).
+- 2 mobile generator trailers available for dispatch; police traffic units requested for manual control.
